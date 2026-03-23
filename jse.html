@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <textarea id="code" rows="10" cols="50">console.log("Hello, World!")</textarea>
+  <button onclick="run()">Run</button>
+  <pre id="output"></pre>
+
+  <script>
+    function run() {
+      const code = document.getElementById('code').value;
+      const logs = [];
+      const iframe = document.createElement('iframe');
+      iframe.sandbox = 'allow-scripts';
+      iframe.style.display = 'none';
+      document.body.appendChild(iframe);
+
+      window.addEventListener('message', (e) => {
+        document.getElementById('output').textContent = e.data.logs.join('\n');
+        iframe.remove();
+      }, { once: true });
+
+      iframe.srcdoc = `<script>
+        const logs = [];
+        console.log = (...a) => logs.push(a.join(' '));
+        try { ${code} } catch(e) { logs.push('Error: ' + e.message); }
+        parent.postMessage({ logs }, '*');
+      <\/script>`;
+    }
+  </script>
+</body>
+</html>
