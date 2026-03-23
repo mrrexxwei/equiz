@@ -1,1 +1,1 @@
-# equiz
+# onlinequiz

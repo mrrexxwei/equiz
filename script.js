@@ -1,4 +1,4 @@
-
+// const API_BASE = `${location.protocol}//${location.hostname}:5000`;
 // ── Student Info ─────────────────────────────────────────────
 let studentName  = '';
 let studentEmail = '';
@@ -438,7 +438,7 @@ async function submitQuiz(autoSubmitted = false) {
   overlay.style.display = 'flex';
 
   try {
-    const response = await fetch('http://192.168.8.195:5000/submit-quiz', {
+    const response = await fetch(`${API_BASE}/submit-quiz`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(jsonData)
@@ -451,7 +451,7 @@ async function submitQuiz(autoSubmitted = false) {
     }
   } catch (err) {
     console.warn('Error sending to Python server:', err);
-    console.log('Make sure Python Flask server is running on http://192.168.8.195:5000');
+    console.log('Make sure Python Flask server is running on ${API_BASE}');
   } finally {
     overlay.style.display = 'none';
   }
