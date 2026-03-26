@@ -1,43 +1,68 @@
 [
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "text": "MBR support up to ____ partitions. (7 points)",
+    "options": ["6", "2", "4", "128"],
+    "answer": "4"
+  },
+  {
+    "type": "mc",
+    "text": "Which keyword is used to define a block of code for animation in CSS? (7 points).", 
+    "options": ["keyframes", "animation", "transition", "translate"],
+    "answer": "keyframes"
+  },
+  {
+    "type": "mc",
+    "text": "The <p></p> elements will take _____ width . (7 points)",
+    "options": ["as much as possible", "as less as needed", "half of available", "as much as content needs"],
+    "answer": "as much as possible"
+  },
+  {
+    "type": "mc",
+    "text": "Which one has the highest speed of data transfer? (7 points)",
+    "options": ["m2", "SSD", "DVD", "HDD"],
     "answer": "interpreted"
   },
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
-    "answer": "interpreted"
+    "text": "The element is comparing the position of _______ when choosing relative position property. (7 points)",
+    "options": ["its default", "its parent", "its neighbor", "the screen"],
+    "answer": "its default"
   },
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
-    "answer": "interpreted"
+    "text": "Which one has the final weight of CSS property? (7 points)",
+    "options": ["important", "inline", "external", "internal"],
+    "answer": "important"
   },
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
-    "answer": "interpreted"
+    "text": "Which one is not a scheme of partitioning in Windows? (7 points)",
+    "options": ["MBR", "GPT", "Dynamic Disk", "Swap"],
+    "answer": "Swap"
   },
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
-    "answer": "interpreted"
+    "text": "Which is the purpose of using <div></div>? (7 points)",
+    "options": ["container", "image", "audio", "footer"],
+    "answer": "container"
   },
   {
     "type": "mc",
-    "text": "(7 points) Python is a _____ programming language.",
-    "options": ["interpreted", "compiled", "assembled", "machine"],
-    "answer": "interpreted"
+    "text": "The "Reposive Page" design principle is responsing to _______. (7 points)",
+    "options": ["user input", "screen size", "network connection", "media content"],
+    "answer": "screen size"
   },
   {
-    "type": "sa",
-    "text": "Define a class name SmartList that has a method called 'sum' that returns the sum of all elements in the list and a method called 'max' that returns the maximum value in the list. (18 points)",
-    "minWords": 10
-  }
+    "type": "mc",
+    "text": "GUID Partition Table (GPT) support up to _______ of each partition. (7 points)",
+    "options": ["2 terabytes", "9 zettabytes", "2 zettabytes", "128 terabytes"],
+    "answer": "9 zettabytes"
+  },
+  {
+    "type": "mc",
+    "text": " RAID6 will need at least ____ of drives to function. (Extra 5 points)",
+    "options": ["6", "2", "3", "4"],
+    "answer": "4"
+  },
 ]
