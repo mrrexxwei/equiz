@@ -6,6 +6,36 @@
     "answer": "interpreted"
   },
   {
+    "type": "mc",
+    "text": "(7 points) Python is a _____ programming language.",
+    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "answer": "interpreted"
+  },
+  {
+    "type": "mc",
+    "text": "(7 points) Python is a _____ programming language.",
+    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "answer": "interpreted"
+  },
+  {
+    "type": "mc",
+    "text": "(7 points) Python is a _____ programming language.",
+    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "answer": "interpreted"
+  },
+  {
+    "type": "mc",
+    "text": "(7 points) Python is a _____ programming language.",
+    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "answer": "interpreted"
+  },
+  {
+    "type": "mc",
+    "text": "(7 points) Python is a _____ programming language.",
+    "options": ["interpreted", "compiled", "assembled", "machine"],
+    "answer": "interpreted"
+  },
+  {
     "type": "sa",
     "text": "Define a class name SmartList that has a method called 'sum' that returns the sum of all elements in the list and a method called 'max' that returns the maximum value in the list. (18 points)",
     "minWords": 10
